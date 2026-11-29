@@ -1,0 +1,10 @@
+# Lab 6 needs the Lab 5 packages as well (chromadb, langchain-chroma, ...); the easiest way is to
+# reuse the Lab 5 virtual environment (rag_env) and add these:
+langchain
+langchain-ollama
+python-dotenv
+pyautogui
+pygetwindow
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

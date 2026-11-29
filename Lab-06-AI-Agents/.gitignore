@@ -1,0 +1,8 @@
+# Secrets and personal data: NEVER push these
+agent/credentials.json
+agent/token.json
+agent/agent_memory.db
+agent/agent_workspace/
+.env
+__pycache__/
+*.pyc
