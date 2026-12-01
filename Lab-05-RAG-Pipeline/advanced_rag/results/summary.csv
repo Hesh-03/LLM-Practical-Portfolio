@@ -1,0 +1,5 @@
+method,recall_at_5,mrr,retrieval_ms
+dense,1.0,0.902,269.835
+bm25,1.0,0.902,0.406
+hybrid,1.0,0.941,160.916
+hybrid_rerank,0.955,0.916,1180.399

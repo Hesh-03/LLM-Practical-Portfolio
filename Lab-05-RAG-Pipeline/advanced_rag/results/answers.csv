@@ -1,0 +1,57 @@
+id,question,method,answer,keyword_score,embedding_similarity,total_seconds
+1,What is the primary role of statistics in data science?,dense,"Here is the answer based on the provided context:
+
+* The primary role of statistics in data science is to provide the necessary tools and methods to handle data, giving deep insights into the data, and to quantify and analyze data.
+* According to the document, statistics plays a vital role in molding data into the required format, final presentation of results, and making it easy for operations to be carried out on data.
+* The document also states that statistics is crucial for data mining, analysis, and data science, and that it provides the best methods for data collection, pre-processing, prediction, and analysis.",1.0,0.6586562287152886,32.4559467000654
+1,What is the primary role of statistics in data science?,hybrid_rerank,"Here is the answer based on the provided context:
+
+* The primary role of statistics in data science is to deal with collecting, pre-processing, analyzing, interpreting, and visualizing data. (Source: Hypothesis Testing (1).pdf, page 1)
+* Statistics plays a key role in giving a proper form to the data before being fed to the algorithms before further analysis. (Source: Hypothesis Testing (1).pdf, page 1)
+* Statistics helps in getting detailed insight into the data. (Source: Hypothesis Testing (1).pdf, page 1)",1.0,0.6611444181557197,29.758281199960038
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,dense,Gregory Piatetsky-Shapiro organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989.,1.0,0.5479398207182585,18.324012299999595
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,hybrid_rerank,Gregory Piatetsky-Shapiro organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989.,1.0,0.5479398207182585,12.176154300104827
+3,What is the difference between discrete and continuous quantitative data?,dense,"Here is the answer based on the provided context:
+
+* Discrete quantitative data takes ordered values based on a certain ranking, and the values are counted. 
+* Continuous quantitative data takes values which are infinite, and the values are measured or counted.",1.0,0.9034977959009869,24.244006299995817
+3,What is the difference between discrete and continuous quantitative data?,hybrid_rerank,"Here is the answer based on the provided context:
+
+* Discrete quantitative data takes ordered values based on certain ranking, and the values are counted. 
+* Continuous quantitative data takes values which are infinite, and the values are measured or counted.",1.0,0.9004435066128361,9.412496300064959
+4,What is the primary purpose of descriptive statistics?,dense,"Here is the answer based on the provided context:
+
+* According to [Source: Hypothesis Testing (1).pdf, page 2], Descriptive statistics are used to describe the basic properties of the data under study.
+* They provide simple summaries about the sample data and the measures.
+* Together with simple graphics analysis, they form the basis of every quantitative analysis of data and help in future prediction.",1.0,0.7662597647092224,26.434690100024454
+4,What is the primary purpose of descriptive statistics?,hybrid_rerank,"Here is the answer based on the provided context:
+
+• Descriptive statistics are used to describe the basic properties of the data under study.
+• They provide simple summaries about the sample data and the measures.
+• Together with simple graphics analysis, they form the basis of every quantitative analysis of data and help in future prediction.",1.0,0.8022263347735504,27.07605109992437
+5,What is the primary purpose of Hypothesis Testing?,dense,"According to the provided documents, the primary purpose of Hypothesis Testing is:
+
+* To make statistical decisions using experimental data.
+* To determine if there is enough potential in the data sample to conclude or infer that a certain condition holds true for an entire population.
+* To check whether or not the identified conclusion represents the population accurately or not.
+
+In other words, the primary purpose of Hypothesis Testing is to test a hypothesis about a population parameter and make a decision based on the results.",1.0,0.7245391806179696,33.37762719998136
+5,What is the primary purpose of Hypothesis Testing?,hybrid_rerank,"According to the provided documents, the primary purpose of Hypothesis Testing is:
+
+* Making statistical decisions using experimental data.
+* To determine if there is enough evidence in the data sample to conclude or infer that a certain condition holds true for an entire population.
+
+[Source: Hypothesis Testing (1).pdf, page 3]",1.0,0.7456937088047095,25.05716119997669
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,dense,"Here is the answer based on the provided context:
+
+• The purpose of setting a threshold significance level (α) in hypothesis testing is to determine the degree of significance for accepting or rejecting a null hypothesis, and to specify the probability of accepting the alternative hypothesis even when the null hypothesis is actually true. 
+• Generally, the threshold significance level (α) is set to the value 0.05, which means there is a 5% probability of accepting the alternative hypothesis even when the null hypothesis is true.",1.0,0.8071595870045,30.873311400064267
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,hybrid_rerank,"Here is the answer based on the provided context:
+
+• The purpose of setting a threshold significance level (α) is to determine the degree of significance for accepting or rejecting a null hypothesis, and it is generally set to the value 0.05, meaning there is a 5% probability of accepting the alternative hypothesis even when the null hypothesis is actually true.",1.0,0.8329352264337428,12.259619600023143
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,dense,"According to the provided documents, the significance threshold value is generally set to the value 0.05, which means there is a 5% probability that you will accept the alternative hypothesis even when your null hypothesis is actually true.",1.0,0.9619774384425812,22.945853500044905
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,hybrid_rerank,"According to the provided documents, the significance threshold value is generally set to the value 0.05, which means there is a 5% probability that you will accept the alternative hypothesis even when your null hypothesis is actually true.",1.0,0.9619774384425812,22.3088754999917
+8,What is the term for finding groups in data sets without prior knowledge?,dense,"Here is the answer based on the provided context:
+
+• The term for finding groups in data sets without prior knowledge is: Clustering.",1.0,0.8358108092144357,12.609936199965887
+8,What is the term for finding groups in data sets without prior knowledge?,hybrid_rerank,• The term for finding groups in data sets without prior knowledge is clustering.,1.0,0.8611221612071069,20.924995000008494

@@ -1,0 +1,89 @@
+id,question,method,first_correct_rank,recall_at_5,reciprocal_rank,retrieval_ms
+1,What is the primary role of statistics in data science?,dense,1,1,1.0,2130.273299990222
+1,What is the primary role of statistics in data science?,bm25,2,1,0.5,0.3819999983534217
+1,What is the primary role of statistics in data science?,hybrid,1,1,1.0,89.0978000825271
+1,What is the primary role of statistics in data science?,hybrid_rerank,2,1,0.5,1047.4453000351787
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,dense,1,1,1.0,163.92580000683665
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,bm25,1,1,1.0,0.3149000694975257
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,hybrid,1,1,1.0,168.03589998744428
+2,Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?,hybrid_rerank,1,1,1.0,1099.2024999577552
+3,What is the difference between discrete and continuous quantitative data?,dense,1,1,1.0,96.08850011136383
+3,What is the difference between discrete and continuous quantitative data?,bm25,1,1,1.0,0.2935000229626894
+3,What is the difference between discrete and continuous quantitative data?,hybrid,1,1,1.0,106.24879994429648
+3,What is the difference between discrete and continuous quantitative data?,hybrid_rerank,1,1,1.0,1033.436099998653
+4,What is the primary purpose of descriptive statistics?,dense,1,1,1.0,85.54100000765175
+4,What is the primary purpose of descriptive statistics?,bm25,1,1,1.0,0.1916999462991953
+4,What is the primary purpose of descriptive statistics?,hybrid,1,1,1.0,80.97170002292842
+4,What is the primary purpose of descriptive statistics?,hybrid_rerank,1,1,1.0,1025.8564000250772
+5,What is the primary purpose of Hypothesis Testing?,dense,1,1,1.0,102.27230004966259
+5,What is the primary purpose of Hypothesis Testing?,bm25,1,1,1.0,0.228899996727705
+5,What is the primary purpose of Hypothesis Testing?,hybrid,1,1,1.0,100.4719000775367
+5,What is the primary purpose of Hypothesis Testing?,hybrid_rerank,1,1,1.0,809.7295999759808
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,dense,1,1,1.0,125.45389996375889
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,bm25,1,1,1.0,0.2797000342980027
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,hybrid,1,1,1.0,124.23010007478297
+6,What is the purpose of setting a threshold significance level in hypothesis testing?,hybrid_rerank,1,1,1.0,756.0440000379458
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,dense,1,1,1.0,193.34770005661994
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,bm25,1,1,1.0,0.4848999669775367
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,hybrid,1,1,1.0,177.3238000459969
+7,What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?,hybrid_rerank,1,1,1.0,829.2478000512347
+8,What is the term for finding groups in data sets without prior knowledge?,dense,1,1,1.0,132.012200076133
+8,What is the term for finding groups in data sets without prior knowledge?,bm25,1,1,1.0,0.4564999835565686
+8,What is the term for finding groups in data sets without prior knowledge?,hybrid,1,1,1.0,134.3695999821648
+8,What is the term for finding groups in data sets without prior knowledge?,hybrid_rerank,1,1,1.0,1278.81950000301
+9,What is one of the topics listed that deals with the study of numerical methods for finding roots of equations?,dense,4,1,0.25,218.4776000212878
+9,What is one of the topics listed that deals with the study of numerical methods for finding roots of equations?,bm25,1,1,1.0,0.5016999784857035
+9,What is one of the topics listed that deals with the study of numerical methods for finding roots of equations?,hybrid,1,1,1.0,203.56300007551908
+9,What is one of the topics listed that deals with the study of numerical methods for finding roots of equations?,hybrid_rerank,1,1,1.0,1129.8676000442356
+10,"If an algorithm requires 2^n operations, how long will it run for an input of size n=50?",dense,1,1,1.0,231.77579999901354
+10,"If an algorithm requires 2^n operations, how long will it run for an input of size n=50?",bm25,1,1,1.0,0.5465000867843628
+10,"If an algorithm requires 2^n operations, how long will it run for an input of size n=50?",hybrid,1,1,1.0,258.81639996077865
+10,"If an algorithm requires 2^n operations, how long will it run for an input of size n=50?",hybrid_rerank,1,1,1.0,1295.560900005512
+11,What type of knowledge is represented by the instructions for Ada to choose a random winner from the responders?,dense,1,1,1.0,244.56189991906285
+11,What type of knowledge is represented by the instructions for Ada to choose a random winner from the responders?,bm25,1,1,1.0,0.3989000106230378
+11,What type of knowledge is represented by the instructions for Ada to choose a random winner from the responders?,hybrid,1,1,1.0,197.30850006453693
+11,What type of knowledge is represented by the instructions for Ada to choose a random winner from the responders?,hybrid_rerank,1,1,1.0,1358.796100015752
+12,What is the formula used to make a new guess in the recipe for deducing the square root of a number x?,dense,1,1,1.0,218.38130010291934
+12,What is the formula used to make a new guess in the recipe for deducing the square root of a number x?,bm25,1,1,1.0,0.5209000082686543
+12,What is the formula used to make a new guess in the recipe for deducing the square root of a number x?,hybrid,1,1,1.0,228.8465000456199
+12,What is the formula used to make a new guess in the recipe for deducing the square root of a number x?,hybrid_rerank,1,1,1.0,1191.1863000132143
+13,What type of computer uses a special program to execute a sequence of instructions in order?,dense,1,1,1.0,234.26619998645037
+13,What type of computer uses a special program to execute a sequence of instructions in order?,bm25,1,1,1.0,0.511599937453866
+13,What type of computer uses a special program to execute a sequence of instructions in order?,hybrid,1,1,1.0,182.5282999780029
+13,What type of computer uses a special program to execute a sequence of instructions in order?,hybrid_rerank,1,1,1.0,1154.876000015065
+14,What are the primitive constructs in the python programming language?,dense,1,1,1.0,133.2991000963375
+14,What are the primitive constructs in the python programming language?,bm25,2,1,0.5,0.3570000408217311
+14,What are the primitive constructs in the python programming language?,hybrid,1,1,1.0,124.17680001817644
+14,What are the primitive constructs in the python programming language?,hybrid_rerank,1,1,1.0,832.5241999700665
+15,What type of error can cause a program to crash or stop running?,dense,1,1,1.0,269.0607999684289
+15,What type of error can cause a program to crash or stop running?,bm25,1,1,1.0,0.4018999170511961
+15,What type of error can cause a program to crash or stop running?,hybrid,1,1,1.0,152.4920999072492
+15,What type of error can cause a program to crash or stop running?,hybrid_rerank,1,1,1.0,943.9424999291077
+16,What are the two main ways to instruct the Python interpreter to perform an action?,dense,1,1,1.0,202.79560005292296
+16,What are the two main ways to instruct the Python interpreter to perform an action?,bm25,1,1,1.0,0.3834000090137124
+16,What are the two main ways to instruct the Python interpreter to perform an action?,hybrid,1,1,1.0,172.07840003538877
+16,What are the two main ways to instruct the Python interpreter to perform an action?,hybrid_rerank,1,1,1.0,1215.1061999611557
+17,What is the primary mechanism used in the proposed Transformer network architecture?,dense,1,1,1.0,160.96950008068234
+17,What is the primary mechanism used in the proposed Transformer network architecture?,bm25,3,1,0.3333333333333333,0.4260999849066138
+17,What is the primary mechanism used in the proposed Transformer network architecture?,hybrid,1,1,1.0,151.2583999428898
+17,What is the primary mechanism used in the proposed Transformer network architecture?,hybrid_rerank,7,0,0.14285714285714285,1590.477199992165
+18,What is the primary effect of using Multi-Head Attention in reducing the number of operations?,dense,3,1,0.3333333333333333,198.72370001394302
+18,What is the primary effect of using Multi-Head Attention in reducing the number of operations?,bm25,1,1,1.0,0.45059993863105774
+18,What is the primary effect of using Multi-Head Attention in reducing the number of operations?,hybrid,2,1,0.5,196.4670999441296
+18,What is the primary effect of using Multi-Head Attention in reducing the number of operations?,hybrid_rerank,1,1,1.0,1269.683999940753
+19,What is the effect of extremely small gradients on the dot product of queries and keys?,dense,1,1,1.0,198.1118000112474
+19,What is the effect of extremely small gradients on the dot product of queries and keys?,bm25,1,1,1.0,0.34449994564056396
+19,What is the effect of extremely small gradients on the dot product of queries and keys?,hybrid,1,1,1.0,171.39919998589903
+19,What is the effect of extremely small gradients on the dot product of queries and keys?,hybrid_rerank,1,1,1.0,1265.3239999199286
+20,What is the formula used for the positional encodings in the encoder and decoder stacks?,dense,1,1,1.0,179.27869991399348
+20,What is the formula used for the positional encodings in the encoder and decoder stacks?,bm25,1,1,1.0,0.3972999984398484
+20,What is the formula used for the positional encodings in the encoder and decoder stacks?,hybrid,1,1,1.0,172.6145000429824
+20,What is the formula used for the positional encodings in the encoder and decoder stacks?,hybrid_rerank,1,1,1.0,1613.603699952364
+21,What was the total number of steps for the big models?,dense,1,1,1.0,180.43549999129027
+21,What was the total number of steps for the big models?,bm25,1,1,1.0,0.43800007551908493
+21,What was the total number of steps for the big models?,hybrid,1,1,1.0,152.49659994151443
+21,What was the total number of steps for the big models?,hybrid_rerank,1,1,1.0,1541.1336000543088
+22,How does reducing attention to a single head affect the Transformer's translation quality compared to the base 8-head setting?,dense,4,1,0.25,237.31530003715307
+22,How does reducing attention to a single head affect the Transformer's translation quality compared to the base 8-head setting?,bm25,2,1,0.5,0.6228999700397253
+22,How does reducing attention to a single head affect the Transformer's translation quality compared to the base 8-head setting?,hybrid,5,1,0.2,195.3488999279216
+22,How does reducing attention to a single head affect the Transformer's translation quality compared to the base 8-head setting?,hybrid_rerank,2,1,0.5,1686.9067000225186

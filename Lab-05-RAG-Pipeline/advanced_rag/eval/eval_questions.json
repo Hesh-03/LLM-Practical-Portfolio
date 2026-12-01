@@ -1,0 +1,315 @@
+[
+  {
+    "id": 1,
+    "question": "What is the primary role of statistics in data science?",
+    "reference_answer": "Statistics plays a vital role in molding data into the required format to final presentation of results.",
+    "keywords": [
+      "statistics",
+      "data",
+      "role"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Who organized and chaired the first Knowledge Discovery in Databases (KDD) workshop in 1989?",
+    "reference_answer": "Gregory Piatetsky-Shapiro",
+    "keywords": [
+      "KDD",
+      "Gregory Piatetsky-Shapiro",
+      "1989"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is the difference between discrete and continuous quantitative data?",
+    "reference_answer": "Discrete quantitative data can take values that can be counted, while continuous quantitative data can take values that are infinite.",
+    "keywords": [
+      "discrete",
+      "continuous",
+      "quantitative",
+      "infinite"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the primary purpose of descriptive statistics?",
+    "reference_answer": "Descriptive statistics are used to describe the basic properties of the data under study, providing simple summaries about the sample data and measures.",
+    "keywords": [
+      "descriptive",
+      "statistics",
+      "properties"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What is the primary purpose of Hypothesis Testing?",
+    "reference_answer": "Hypothesis testing is used to determine if there is enough potential in the data sample to conclude or infer that a certain condition holds true for an entire population.",
+    "keywords": [
+      "Hypothesis",
+      "Testing",
+      "Population"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What is the purpose of setting a threshold significance level in hypothesis testing?",
+    "reference_answer": "The threshold significance level is set to determine the threshold value beyond which the null hypothesis is rejected, indicating a statistically significant result.",
+    "keywords": [
+      "threshold",
+      "significance",
+      "level"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is the significance threshold value that indicates a 5% probability of accepting the alternative hypothesis when the null hypothesis is true?",
+    "reference_answer": "The significance threshold value is generally set to 0.05, indicating a 5% probability of accepting the alternative hypothesis even when the null hypothesis is true.",
+    "keywords": [
+      "significance",
+      "threshold",
+      "probability"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What is the term for finding groups in data sets without prior knowledge?",
+    "reference_answer": "Clustering is often used to find groups in data sets without prior knowledge.",
+    "keywords": [
+      "Clustering",
+      "Data",
+      "Groups"
+    ],
+    "source": "Hypothesis Testing (1).pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What is one of the topics listed that deals with the study of numerical methods for finding roots of equations?",
+    "reference_answer": "Numerical analysis: root finding",
+    "keywords": [
+      "Numerical",
+      "analysis",
+      "root",
+      "finding"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 10,
+    "question": "If an algorithm requires 2^n operations, how long will it run for an input of size n=50?",
+    "reference_answer": "The algorithm will take a much longer time (1 year < t) because it requires 2n operations, which is twice as many as the original algorithm requiring n2 operations.",
+    "keywords": [
+      "1 year",
+      "longer",
+      "2^n"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What type of knowledge is represented by the instructions for Ada to choose a random winner from the responders?",
+    "reference_answer": "This is an example of imperative knowledge, as it provides a step-by-step guide on how to choose a winner.",
+    "keywords": [
+      "imperative",
+      "instructions",
+      "knowledge"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What is the formula used to make a new guess in the recipe for deducing the square root of a number x?",
+    "reference_answer": "The new guess is made by averaging the current guess g and x/g.",
+    "keywords": [
+      "averaging",
+      "guess",
+      "x/g"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What type of computer uses a special program to execute a sequence of instructions in order?",
+    "reference_answer": "Stored program computer uses a special program to execute a sequence of instructions in order.",
+    "keywords": [
+      "Stored",
+      "program",
+      "special"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      10
+    ]
+  },
+  {
+    "id": 14,
+    "question": "What are the primitive constructs in the python programming language?",
+    "reference_answer": "In the python programming language, primitive constructs are words and strings.",
+    "keywords": [
+      "words",
+      "strings",
+      "constructs"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 15,
+    "question": "What type of error can cause a program to crash or stop running?",
+    "reference_answer": "Static semantic errors can cause unpredictable behavior, including program crashes or stops running.",
+    "keywords": [
+      "static",
+      "semantic",
+      "errors"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      17
+    ]
+  },
+  {
+    "id": 16,
+    "question": "What are the two main ways to instruct the Python interpreter to perform an action?",
+    "reference_answer": "Commands can be typed directly in a shell or stored in a file that is read into the shell and evaluated.",
+    "keywords": [
+      "commands",
+      "instruct",
+      "interpreted"
+    ],
+    "source": "L1. Introduction to Computer Science _1_.pdf",
+    "pages": [
+      18
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is the primary mechanism used in the proposed Transformer network architecture?",
+    "reference_answer": "The Transformer network architecture is based solely on attention mechanisms.",
+    "keywords": [
+      "Transformer",
+      "attention",
+      "mechanism",
+      "architecture"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "question": "What is the primary effect of using Multi-Head Attention in reducing the number of operations?",
+    "reference_answer": "The primary effect is reduced effective resolution due to averaging attention-weighted positions.",
+    "keywords": [
+      "Multi-Head",
+      "Attention",
+      "Resolution"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": 19,
+    "question": "What is the effect of extremely small gradients on the dot product of queries and keys?",
+    "reference_answer": "For large values of d_k, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients.",
+    "keywords": [
+      "gradients",
+      "dot product",
+      "variance"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": 20,
+    "question": "What is the formula used for the positional encodings in the encoder and decoder stacks?",
+    "reference_answer": "PE(pos,2i) = sin(pos/10000^(2i/d_model)) and PE(pos,2i+1) = cos(pos/10000^(2i/d_model))",
+    "keywords": [
+      "sine",
+      "cosine",
+      "PE"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What was the total number of steps for the big models?",
+    "reference_answer": "The big models were trained for 300,000 steps.",
+    "keywords": [
+      "steps",
+      "big",
+      "models"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": 22,
+    "question": "How does reducing attention to a single head affect the Transformer's translation quality compared to the base 8-head setting?",
+    "reference_answer": "Increasing the number of attention heads results in a decrease in model quality, with single-head attention being 0.9 BLEU worse than the best setting.",
+    "keywords": [
+      "attention",
+      "heads",
+      "quality",
+      "BLEU"
+    ],
+    "source": "seminal paper.pdf",
+    "pages": [
+      9
+    ]
+  }
+  
+]
